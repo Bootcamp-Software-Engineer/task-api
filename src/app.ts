@@ -14,3 +14,5 @@ app.use("/auth", authRouter);
 app.use("/tasks", requireAuth, tasksRouter);
 app.use(notFound);
 app.use(errorHandler);
+
+app.set("trust proxy", 1);
